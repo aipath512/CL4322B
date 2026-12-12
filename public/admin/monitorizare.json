@@ -1,13 +1,13 @@
 {
- "generat": "2026-12-11T18:10:55Z",
+ "generat": "2026-12-12T16:54:08Z",
  "frecventa": "zilnic, automat (GitHub Actions)",
  "firme": [
   {
    "firma": "CPS — Conexiuni Professional Service",
    "url": "https://www.cps.com.ro/tarife",
-   "verificat": "2026-12-11T18:10:55Z",
-   "ok": false,
-   "eroare": "Site-ul refuză citirea automată (403). Se verifică manual.",
+   "verificat": "2026-12-12T16:54:08Z",
+   "status": 200,
+   "ok": true,
    "preturi": [
     "Ce înseamnă intervenția prioritară de 500 lei și când se aplică?",
     "Autorizație de funcționare la prima punere în funcțiune (ISCIR) , centrale de 24–35 kW — 365 lei",
@@ -38,12 +38,13 @@
     "PROMOȚII"
    ],
    "hash_preturi": "6f134c316beccc05",
+   "hash_pagina": "9d4c40c517ee4b7c",
    "ultima_schimbare": "2026-12-03T00:28:59Z"
   },
   {
    "firma": "Future Line Instal (Termoserv)",
    "url": "https://www.termoserv.ro/contact/",
-   "verificat": "2026-12-11T18:10:55Z",
+   "verificat": "2026-12-12T16:54:08Z",
    "status": 200,
    "ok": true,
    "preturi": [
@@ -57,7 +58,7 @@
   {
    "firma": "PMC ServInstal (PMC Aer Condiționat)",
    "url": "https://pmcaerconditionat.ro/preturi-servicii/",
-   "verificat": "2026-12-11T18:10:55Z",
+   "verificat": "2026-12-12T16:54:08Z",
    "status": 200,
    "ok": true,
    "preturi": [
@@ -113,7 +114,7 @@
   {
    "firma": "Home Clima",
    "url": "https://home-clima.ro/montaj-aer-conditionat-bucuresti/",
-   "verificat": "2026-12-11T18:10:55Z",
+   "verificat": "2026-12-12T16:54:08Z",
    "status": 200,
    "ok": true,
    "preturi": [
@@ -132,7 +133,7 @@
   {
    "firma": "Instal AeroCris SRL",
    "url": "https://instal-aerocris.ro/instalare-aer-conditionat/",
-   "verificat": "2026-12-11T18:10:55Z",
+   "verificat": "2026-12-12T16:54:08Z",
    "status": 200,
    "ok": true,
    "preturi": [
@@ -152,7 +153,7 @@
   {
    "firma": "ACME Instal",
    "url": "https://acmeinstal.ro/",
-   "verificat": "2026-12-11T18:10:55Z",
+   "verificat": "2026-12-12T16:54:08Z",
    "status": 200,
    "ok": true,
    "preturi": [],
@@ -164,7 +165,7 @@
   {
    "firma": "Climatico",
    "url": "https://www.climatico.ro/informatii-de-contact",
-   "verificat": "2026-12-11T18:10:55Z",
+   "verificat": "2026-12-12T16:54:08Z",
    "ok": false,
    "eroare": "Site-ul refuză citirea automată (403). Se verifică manual.",
    "preturi": [],
@@ -175,7 +176,7 @@
   {
    "firma": "David Engineering",
    "url": "https://david-engineering.ro/instalatii-sanitare/instalator-autorizat-non-stop/",
-   "verificat": "2026-12-11T18:10:55Z",
+   "verificat": "2026-12-12T16:54:08Z",
    "status": 200,
    "ok": true,
    "preturi": [],
@@ -187,7 +188,7 @@
   {
    "firma": "Prodimar",
    "url": "https://www.prodimar.ro/instalatii-de-climatizare-oferte-preturi-a21",
-   "verificat": "2026-12-11T18:10:55Z",
+   "verificat": "2026-12-12T16:54:08Z",
    "status": 200,
    "ok": true,
    "preturi": [],
@@ -199,7 +200,7 @@
   {
    "firma": "Clima General Install",
    "url": "https://www.climageneralinstall.ro/despre-noi/",
-   "verificat": "2026-12-11T18:10:55Z",
+   "verificat": "2026-12-12T16:54:08Z",
    "status": 200,
    "ok": true,
    "preturi": [],
@@ -210,6 +211,13 @@
   }
  ],
  "evenimente": [
+  {
+   "data": "2026-12-12T16:54:08Z",
+   "firma": "CPS — Conexiuni Professional Service",
+   "tip": "Pagina a revenit online",
+   "aparute": [],
+   "disparute": []
+  },
   {
    "data": "2026-12-04T03:11:03Z",
    "firma": "CPS — Conexiuni Professional Service",
@@ -743,6 +751,11 @@
   {
    "data": "2026-12-11T18:10:55Z",
    "ok": 8,
+   "total": 10
+  },
+  {
+   "data": "2026-12-12T16:54:08Z",
+   "ok": 9,
    "total": 10
   }
  ]
